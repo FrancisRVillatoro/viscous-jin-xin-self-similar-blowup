@@ -1,0 +1,7 @@
+# Outputs written by run_all.sh
+certificate/results/
+observables/bounds.csv
+ladder/*.csv
+thermal/*.csv
+figures/pdf/
+__pycache__/

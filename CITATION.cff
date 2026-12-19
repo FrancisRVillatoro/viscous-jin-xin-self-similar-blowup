@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+type: software
+title: "Self-similar blow-up in a viscous Jin–Xin system: programs and data"
+abstract: "Programs and data for the article Stable and codimension-two self-similar blow-up in a viscous Jin–Xin system. They verify the computer-assisted parts of its proofs in exact integer and rational arithmetic, run its numerical experiments, and produce its figures and the double-precision values quoted in its text."
+authors:
+  - family-names: Villatoro
+    given-names: Francisco R.
+    orcid: "https://orcid.org/0000-0003-4314-6213"
+    affiliation: "Escuela de Ingenierías Industriales, Universidad de Málaga, Spain"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/FrancisRVillatoro/viscous-jin-xin-self-similar-blowup"
+keywords:
+  - self-similar blow-up
+  - relaxation systems
+  - computer-assisted proof
+  - Evans function
+  - nonlinear transmission lines
+  - heat-flux relaxation

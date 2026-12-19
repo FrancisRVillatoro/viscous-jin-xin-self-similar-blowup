@@ -1,0 +1,8 @@
+# Python packages for the experiments, the figures and the generation of the input tables.
+# The verification programs of certificate/ and observables/ need only the standard library.
+# The lower bounds are the oldest versions with which the experiments and the generation of the
+# input tables were run. The scripts of figures/ were run with numpy 2.5.3, scipy 1.18.1 and
+# matplotlib 3.11.2.
+numpy>=2.3.5
+scipy>=1.17.0
+matplotlib>=3.10.8

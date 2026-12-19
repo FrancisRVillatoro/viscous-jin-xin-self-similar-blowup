@@ -1,0 +1,2 @@
+# Keep every file byte for byte, so that the digests of SHA256SUMS hold on any checkout.
+* -text
